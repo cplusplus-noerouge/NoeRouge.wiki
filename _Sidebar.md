@@ -1,1 +1,1 @@
-test
+NoeRouge is a rogue-like class project.
